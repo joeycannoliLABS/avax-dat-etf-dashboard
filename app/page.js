@@ -73,50 +73,50 @@ var INTL_ETPS = [
     id: "21shares-avax", name: "21Shares Avalanche Staking ETP", ticker: "AVAX",
     sponsor: "21Shares", exchange: "SIX / Xetra / Euronext", domicile: "Switzerland",
     isin: "CH1135202088", inception: "2021-11-18",
-    aum: 8142188, aumUsd: 8142188, aumCurrency: "USD", fee: 2.50,
+    aum: 8623771, aumUsd: 8623771, aumCurrency: "USD", fee: 2.50,
     staking: true, stakingPct: null,
-    navPerShare: 1.03, navCurrency: "USD",
-    sharesOutstanding: 7920000, entitlement: 0.180440, priceAtSnapshot: 5.70,
-    holdingsSource: "calculated", avaxHoldings: 1429084,
-    status: "Live", asOf: "2026-12-11",
+    navPerShare: 1.09, navCurrency: "USD",
+    sharesOutstanding: 7920000, entitlement: 0.180352, priceAtSnapshot: 6.04,
+    holdingsSource: "calculated", avaxHoldings: 1428391,
+    status: "Live", asOf: "2026-12-18",
     color: "#F59E0B", url: "https://www.21shares.com/en-eu/product/avax"
   },
   {
     id: "vaneck-vava", name: "VanEck Avalanche ETN", ticker: "VAVA",
     sponsor: "VanEck", exchange: "Xetra / Euronext", domicile: "Liechtenstein",
     isin: "DE000A3GV1T7", inception: "2021-12-08",
-    aum: 5623797, aumUsd: 5623797, aumCurrency: "USD", fee: 1.50,
+    aum: 5809245, aumUsd: 5809245, aumCurrency: "USD", fee: 1.50,
     staking: false, stakingPct: null,
-    navPerShare: 0.59, navCurrency: "USD",
-    sharesOutstanding: 9531859, entitlement: 0.103134, priceAtSnapshot: 5.72,
-    holdingsSource: "published", avaxHoldings: 983058,
-    status: "Live", asOf: "2026-12-11",
+    navPerShare: 0.61, navCurrency: "USD",
+    sharesOutstanding: 9523352, entitlement: 0.103837, priceAtSnapshot: 5.87,
+    holdingsSource: "published", avaxHoldings: 988881,
+    status: "Live", asOf: "2026-12-18",
     color: "#3B82F6", url: "https://www.vaneck.com/lu/en/investments/avalanche-etp/"
   },
   {
     id: "virtune-viravax", name: "Virtune Avalanche ETP", ticker: "VIRAVAX",
     sponsor: "Virtune", exchange: "Nasdaq Stockholm / Helsinki", domicile: "Sweden",
     isin: "SE0022050092", inception: "2024-07-04",
-    aum: 1157171, aumUsd: 1157171, aumCurrency: "USD", fee: 1.49,
+    aum: 1217678, aumUsd: 1217678, aumCurrency: "USD", fee: 1.49,
     staking: false, stakingPct: null,
-    navPerShare: 0.05, navCurrency: "USD",
+    navPerShare: 0.06, navCurrency: "USD",
     // Entitlement carried from the last Chainlink-verified balance
     // (201,310 / 20,709,550), decayed at the 1.49% fee, times new units out.
-    sharesOutstanding: 21250000, entitlement: 0.009692, priceAtSnapshot: 5.62,
-    holdingsSource: "calculated", avaxHoldings: 205951,
-    status: "Live", asOf: "2026-12-11",
+    sharesOutstanding: 21250000, entitlement: 0.009689, priceAtSnapshot: 5.91,
+    holdingsSource: "calculated", avaxHoldings: 205896,
+    status: "Live", asOf: "2026-12-18",
     color: "#10B981", url: "https://www.virtune.com/en/product/avalanche"
   },
   {
     id: "valour-avax", name: "Valour Avalanche", ticker: "AVAX",
     sponsor: "Valour", exchange: "Nordic Growth Market", domicile: "Switzerland",
     isin: "CH1114178788", inception: "2021-09-01",
-    aum: 42388, aumUsd: 42388, aumCurrency: "USD", fee: 1.90,
+    aum: 44750, aumUsd: 44750, aumCurrency: "USD", fee: 1.90,
     staking: false, stakingPct: null,
-    navPerShare: 0.48, navCurrency: "EUR",
-    sharesOutstanding: 82289, entitlement: 0.090077, priceAtSnapshot: 5.72,
-    holdingsSource: "calculated", avaxHoldings: 7412,
-    status: "Live", asOf: "2026-12-11",
+    navPerShare: 0.51, navCurrency: "EUR",
+    sharesOutstanding: 82289, entitlement: 0.090044, priceAtSnapshot: 6.04,
+    holdingsSource: "calculated", avaxHoldings: 7410,
+    status: "Live", asOf: "2026-12-18",
     color: "#A855F7", url: "https://valour.com/en/products/valour-avalanche-avax"
   }
 ];
@@ -148,11 +148,11 @@ var ETFS_STATIC = [
     ticker: "GAVA",
     sponsor: "Grayscale",
     exchange: "NASDAQ",
-    aum: 4790220,
-    avaxHoldings: 845267,
+    aum: 5106420,
+    avaxHoldings: 846104,
     sponsorFee: 0.35,
-    stakingPct: 76.96,
-    navPerShare: 13.76,
+    stakingPct: 76.89,
+    navPerShare: 14.66,
     stakingMax: 85,
     status: "Live",
     description: "Converted from Grayscale Avalanche Trust to a spot staking ETF. Launched March 13, 2026 on NASDAQ. Allows staking up to 85% of AVAX holdings for yield generation.",
@@ -167,11 +167,11 @@ var ETFS_STATIC = [
     ticker: "BAVA",
     sponsor: "Bitwise",
     exchange: "NYSE Arca (pending)",
-    aum: 15421007,
-    avaxHoldings: 2704254,
+    aum: 16310664,
+    avaxHoldings: 2705503,
     sponsorFee: 0.34,
-    stakingPct: 63.13,
-    navPerShare: 15.64,
+    stakingPct: 70,
+    navPerShare: 16.47,
     stakingMax: 70,
     status: "Live",
     description: "Filed amended S-1 Nov 2025. First U.S. ETF proposal to include staking at launch. Plans to stake up to 70% of holdings.",
@@ -282,7 +282,7 @@ var ETF_HISTORY = [
   { date: "Sep 2026", avax: 5372052, intl: 3162315, label: "International ETPs added to tracking" },
   { date: "Oct 2026", avax: 5641375, intl: 2577093, label: "U.S. steady; 21Shares redeems 1.1M units" },
   { date: "Nov 2026", avax: 5524303, intl: 2582056, label: "Holdings steady as AVAX price falls" },
-  { date: "Dec 2026", avax: 5526519, intl: 2625505, label: "Holdings steady as AVAX price falls" }
+  { date: "Dec 2026", avax: 5530261, intl: 2630578, label: "Holdings steady; BAVA staking hits 70% cap" }
 ];
 
 function HoldingsTimeChart({ history, currentTotal, compact, chartHeight }) {
@@ -770,9 +770,9 @@ function EntityCard({ e, price, circ, isOpen, onToggle }) {
 }
 
 var RWA_MANUAL = {
-  distributed: 1317117077,
+  distributed: 1274660821,
   represented: 11403101284,
-  stablecoinMcap: 928210000
+  stablecoinMcap: 832020000
 };
 var RWA_WEEKLY = [
   { date: "Aug 2024", distributed: 120000000, represented: 180000000 },
@@ -803,13 +803,13 @@ var RWA_WEEKLY = [
   { date: "Sep 2026", distributed: 1821967032, represented: 11404381325 },
   { date: "Oct 2026", distributed: 1589117135, represented: 11403501297 },
   { date: "Nov 2026", distributed: 1340661466, represented: 11403501297 },
-  { date: "Dec 2026", distributed: 1317117077, represented: 11403101284 }
+  { date: "Dec 2026", distributed: 1274660821, represented: 11403101284 }
 ];
 
 var RWA_SUMMARY = {
   distributed: RWA_MANUAL.distributed,
   represented: RWA_MANUAL.represented,
-  rwaCount: 1371,
+  rwaCount: 1374,
   holders: 8036,
   stablecoinMcap: RWA_MANUAL.stablecoinMcap,
   source: "RWA.xyz",
@@ -1202,12 +1202,12 @@ export default function Dashboard() {
     ticker: "VAVX",
     sponsor: "VanEck",
     exchange: "NASDAQ",
-    aum: 11272348,
-    avaxHoldings: vavxData && vavxData.avaxHoldings ? vavxData.avaxHoldings : 1976998,
+    aum: 11925942,
+    avaxHoldings: vavxData && vavxData.avaxHoldings ? vavxData.avaxHoldings : 1978654,
     sponsorFee: 0.20,
     feeWaiver: null,
-    stakingPct: 79.98,
-    navPerShare: vavxData && vavxData.navPrice ? vavxData.navPrice : 11.87,
+    stakingPct: 79.99,
+    navPerShare: vavxData && vavxData.navPrice ? vavxData.navPrice : 12.55,
     stakingMax: 70,
     status: "Live",
     description: "First U.S.-listed spot AVAX ETF. Offers price exposure plus potential staking rewards via Coinbase Crypto Services. Launched January 26, 2026.",
